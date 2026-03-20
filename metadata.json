@@ -1,0 +1,9 @@
+{
+  "name": "Remix: 逻Claw",
+  "description": "7x24小时，随时随地召唤的全能 AI 助手",
+  "requestFramePermissions": [
+    "display-capture",
+    "camera",
+    "microphone"
+  ]
+}
